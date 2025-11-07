@@ -1,0 +1,33 @@
+{
+  "id": "kotochelik",
+  "title": "Коточелик",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "authors": [
+    {
+      "name": "Vanilka",
+      "email": "maxigriga@mail.ru",
+      "flags": {}
+    }
+  ],
+  "flags": {
+    "canUpload": true
+  },
+  "packs": [
+    {
+      "name": "kot-4",
+      "label": "Коточелик",
+      "path": "packs/kot-4",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "description": ""
+}

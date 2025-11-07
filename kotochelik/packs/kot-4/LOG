@@ -1,0 +1,11 @@
+2025/11/08-00:01:59.891 2bfc Recovering log #12
+2025/11/08-00:01:59.891 2bfc Recovering log #14
+2025/11/08-00:01:59.896 2bfc Delete type=0 #12
+2025/11/08-00:01:59.896 2bfc Delete type=0 #14
+2025/11/08-00:01:59.896 2bfc Delete type=3 #10
+2025/11/08-00:01:59.896 2bfc Delete type=3 #12
+2025/11/08-00:03:18.086 14ac Level-0 table #18: started
+2025/11/08-00:03:18.086 14ac Level-0 table #18: 0 bytes OK
+2025/11/08-00:03:18.087 14ac Delete type=0 #16
+2025/11/08-00:03:18.092 14ac Manual compaction at level-0 from '!folders!6KkWSYT64dJrIjVa' @ 72057594037927935 : 1 .. '!items!xY3ySbkD5DaqNYKn' @ 0 : 0; will stop at (end)
+2025/11/08-00:03:18.092 14ac Manual compaction at level-1 from '!folders!6KkWSYT64dJrIjVa' @ 72057594037927935 : 1 .. '!items!xY3ySbkD5DaqNYKn' @ 0 : 0; will stop at (end)
